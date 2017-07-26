@@ -1,8 +1,7 @@
 use this line 
 ```
-Farmer.objects.last().id
+Farmer.objects.last().id //Farmer = model name
 ```
-Farmer = model name
 
 if you want to get last inserted object 
 ```
