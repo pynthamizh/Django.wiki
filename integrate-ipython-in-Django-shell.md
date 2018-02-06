@@ -6,11 +6,14 @@ pip install ipython
 ```
 4. install django extension via pip
 ```
-pip install django_extensions
+pip install django-extensions
 ```
 5. add this in settings.py
 ```
-'django_extensions'
+INSTALLED_APPS = (
+  ...
+  'django_extensions'
+  ...
 ```
 6. run this command 
 ```
